@@ -13,13 +13,13 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      height: 100vh;
+      min-height: 100vh;
     }
     .container {
       display: grid;
       grid-template-columns: 1fr;
       gap: 20px;
-      max-width: 600px;
+      max-width: 700px;
       width: 100%;
     }
     .section {
@@ -33,7 +33,7 @@
       width: 150px;
       border-radius: 50%;
     }
-    h1 {
+    h1, h2 {
       margin: 10px 0;
     }
     ul {
@@ -50,15 +50,18 @@
 </head>
 <body>
   <div class="container">
-    <!-- Rama 1: Foto -->
 
-<div class="section">
-    <img src="foto/WhatsApp Image 2025-09-05 at 7.39.52 AM.jpeg" alt="Foto de perfil" width="250">
-</div>
+    <!-- Rama 1: Foto -->
+ <img src="foto/WhatsApp Image 2025-09-05 at 7.39.52 AM.jpeg" alt="Foto de perfil">
+
 
     <!-- Rama 2: Nombre -->
     <div class="section">
       <h1>Danny Fernando Muñoz Pantoja</h1>
+      <p><strong>Edad:</strong> 21 años</p>
+      <p><strong>Ciudad:</strong> Pasto, Colombia</p>
+      <p><strong>Correo:</strong> danny@example.com</p>
+      <p><strong>Teléfono:</strong> +57 300 000 0000</p>
     </div>
 
     <!-- Rama 3: Habilidades -->
@@ -72,6 +75,7 @@
         <li>Aprendizaje rápido</li>
       </ul>
     </div>
+
   </div>
 </body>
 </html>
